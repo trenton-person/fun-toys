@@ -7,7 +7,7 @@ client_id = '1528506124620398722'
 RPC = Presence(client_id)
 RPC.connect()
 
-print("Discord Rich Presence is running! Go check your profile.")
+print("other people now think you're playing GTA 6")
 
 
 RPC.update(
@@ -19,7 +19,7 @@ RPC.update(
     buttons=[
         {
             "label": "Join Session", 
-            "url": "https://dotfic.com/zDyk"  # rock roll idk if this works
+            "url": "https://dotfic.com/zDyk"  # rick roll idk if this works
         }
     ]
 )
@@ -29,5 +29,5 @@ try:
     while True:
         time.sleep(15)
 except KeyboardInterrupt:
-    print("\nShutting down prank...")
+    print("\nGoodbye!")
     RPC.close()
